@@ -1,5 +1,40 @@
 [
   {
+    "arxiv_id": "2612.06316v1",
+    "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
+    "authors": [
+      "Haodi Weng",
+      "Bohan Li",
+      "Tong Zhao",
+      "Dongcheng Luo",
+      "Zhenxin Diao",
+      "Xiwu Chen",
+      "Feiyang Tan",
+      "Hangning Zhou",
+      "Hao Zhao"
+    ],
+    "published": "2026-12-03T18:59:47+00:00",
+    "updated": "2026-12-03T18:59:47+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.06316v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.06316v1",
+    "arxiv_categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract_en": "End-to-end autonomous driving increasingly relies on Transformer architectures, yet their growing parameter count and inference cost remain major obstacles to real-time deployment. We investigate whether looped Transformers, which reuse a small set of blocks across computation steps, can reduce model size and inference cost without sacrificing driving performance. Taking a strong Transformer-based driving architecture as our testbed, we systematically introduce looping into its perception, trajectory generation, and trajectory scoring modules. We find that looping is effective for perception and trajectory generation, reducing model size and computation while retaining competitive driving performance. Surprisingly, the same strategy does not help the trajectory scorer and slightly lowers driving performance. This asymmetry may reflect the nature of the underlying computation: perception and trajectory generation iteratively refine representations, whereas scoring involves several different judgments that a single shared block may not serve equally well. We further find that directly adapting a pretrained vision backbone to a looped architecture yields worse driving performance than distilling it first. We therefore adopt a two-stage training strategy: first distilling pretrained DINOv2 features into the looped encoder, then adapting it to driving with lightweight LoRA parameters while keeping the distilled backbone frozen. Together, these findings lead to LoopDrive, a compact end-to-end driving architecture with selectively looped Transformers that achieves a better model-size-compute-performance trade-off. Beyond model compression, our study reveals that the benefit of looping depends on each module's computational role, providing a practical principle for designing compact autonomous driving models.",
+    "abstract_zh": "端到端自动驾驶越来越依赖于 Transformer 架构，然而其参数量的增加和推理成本的上升仍然是实时部署的主要障碍。我们研究了循环 Transformer（即在计算步骤中复用少量块）是否能够在不牺牲驾驶性能的情况下降低模型规模和推理成本。以一个强大的基于 Transformer 的驾驶架构为实验平台，我们系统地将其感知、轨迹生成和轨迹评分模块引入了循环机制。我们发现，循环机制对于感知和轨迹生成是有效的，能够在保持竞争力驾驶性能的同时减少模型规模和计算量。令人惊讶的是，同样的策略对轨迹评分器没有帮助，反而略微降低了驾驶性能。这种不对称性可能反映了底层计算的本质：感知和轨迹生成是对表示的迭代细化，而评分涉及多种不同的判断，单个共享块可能无法同等胜任。我们进一步发现，直接将预训练视觉主干适配到循环架构的效果不如先进行蒸馏。因此，我们采用两阶段训练策略：首先将预训练的 DINOv2 特征蒸馏到循环编码器中，然后在保持蒸馏主干冻结的情况下，利用轻量级 LoRA 参数使其适应驾驶任务。综上所述，这些发现促成了 LoopDrive，这是一种具有选择性循环 Transformer 的紧凑型端到端驾驶架构，实现了更好的模型大小、计算和性能权衡。除了模型压缩，我们的研究还揭示了循环机制的益处取决于每个模块的计算角色，为设计紧凑型自动驾驶模型提供了实用原则。",
+    "summary_zh": "针对端到端自动驾驶中 Transformer 架构参数量大且推理成本高的问题，本文提出了 LoopDrive 架构，通过选择性地对感知和轨迹生成模块应用循环 Transformer 机制实现模型压缩。研究发现循环机制的有效性与模块计算角色相关，并通过两阶段蒸馏与 LoRA 适配策略在保持驾驶性能的前提下实现了更优的计算效率平衡。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "distillation"
+    ],
+    "base_arxiv_id": "2612.06316",
+    "version": 1
+  },
+  {
     "arxiv_id": "2612.02720v1",
     "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
     "authors": [
@@ -21,8 +56,8 @@
       "cs.RO"
     ],
     "abstract_en": "Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available at training time into improvements in a deployment-time policy. We introduce CritiqueWheel, a critique-privileged self-distillation framework that uses critiques of a model's failures as privileged supervision for trajectory-producing VLAs. After pretraining a driving VLA, we mine poor trajectory predictions and generate textual critiques with a VLM critic that diagnose each error using the ground-truth trajectory. We use the failed trajectory and critique as privileged context for a teacher, then distill its behavior into a student that receives only deployment-time inputs. To prevent the teacher from over-relying on information unavailable to the student, we introduce a privileged information bottleneck that regularizes it toward the original unprivileged VLA. We find that the most accurate privileged teacher is not the best distillation target, revealing a trade-off between exploiting corrective feedback and preserving distillability. Compared with continued supervised training, standard self-distillation, and variants without informative feedback, our method substantially improves downstream driving metrics. On the WOD-E2E benchmark, CritiqueWheel achieves state-of-the-art rater feedback score; on NAVSIM benchmarks, it improves pseudo-closed-loop planning across multiple VLA backbones and continues to improve over repeated cycles of failure mining. Our results demonstrate that self-distilling corrective critiques can turn privileged information available only during training into improved deployment-time policies, while showing that controlling teacher reliance on this information is important for effective transfer.",
-    "abstract_zh": "",
-    "summary_zh": "Gemini 总结暂不可用。英文摘要要点预览：Open-source vision-language-action (VLA) models for autonomous driving can make systematic errors on challenging scenarios, and additional supervised training can exacerbate these failures. Privileged self-distillation promises to convert information available...",
+    "abstract_zh": "用于自动驾驶的开源视觉-语言-动作 (VLA) 模型在面对具有挑战性的场景时可能会产生系统性错误，而额外的监督训练可能会加剧这些失败。特权自蒸馏有望将训练时可用的信息转化为部署时策略的改进。我们介绍了 CritiqueWheel，这是一个利用模型失败评论作为轨迹生成 VLA 特权监督的评论特权自蒸馏框架。在预训练驾驶 VLA 后，我们挖掘出糟糕的轨迹预测，并使用 VLM 评论家根据地面实况轨迹诊断每个错误，生成文本评论。我们利用失败的轨迹和评论作为教师模型的特权上下文，然后将其行为蒸馏给仅接收部署时输入的学生模型。为了防止教师模型过度依赖学生无法获得的信息，我们引入了一个特权信息瓶颈，将其正则化至原始的非特权 VLA。我们发现最准确的特权教师并非最佳的蒸馏目标，这揭示了利用纠正性反馈与保持可蒸馏性之间的权衡。与持续监督训练、标准自蒸馏以及缺乏信息反馈的变体相比，我们的方法显著提高了下游驾驶指标。在 WOD-E2E 基准测试中，CritiqueWheel 达到了最先进的评估者反馈评分；在 NAVSIM 基准测试中，它改善了跨多个 VLA 主干网络的伪闭环规划，并随着重复的失败挖掘周期持续改进。我们的研究结果表明，自蒸馏纠正性评论可以将仅在训练期间可用的特权信息转化为改进的部署时策略，同时表明控制教师对该信息的依赖对于有效的迁移至关重要。",
+    "summary_zh": "针对自动驾驶 VLA 模型在复杂场景下的系统性失效问题，本文提出了 CritiqueWheel 自蒸馏框架，利用包含 ground-truth 诊断信息的文本评论作为特权上下文来训练学生模型。通过引入特权信息瓶颈以平衡纠正反馈与模型的可蒸馏性，该方法在多个自动驾驶基准测试中显著提升了规划性能，优于传统的持续监督训练和标准自蒸馏方法。",
     "domain_keywords": [
       "autonomous driving",
       "end-to-end"
@@ -32,8 +67,7 @@
       "distillation"
     ],
     "base_arxiv_id": "2612.02720",
-    "version": 1,
-    "summary_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    "version": 1
   },
   {
     "arxiv_id": "2611.38619v1",
