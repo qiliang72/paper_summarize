@@ -1,5 +1,70 @@
 [
   {
+    "arxiv_id": "2612.13257v1",
+    "title": "BATPriors: Learning Behavior-Aware Trajectory Priors for End-to-End Autonomous Driving",
+    "authors": [
+      "Haojie Gui",
+      "Kai Yang",
+      "Yuansheng Lian",
+      "Anyou Wang",
+      "Ning Deng",
+      "Mengchi Cai",
+      "Junjie Zhang",
+      "Xiaolin Tang",
+      "Meng Li",
+      "Shen Li"
+    ],
+    "published": "2026-12-08T14:19:37+00:00",
+    "updated": "2026-12-08T14:19:37+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.13257v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.13257v1",
+    "arxiv_categories": [
+      "cs.RO"
+    ],
+    "abstract_en": "A single driving scene may support multiple feasible maneuvers, yet existing driving datasets typically provide only one expert trajectory per scene. Learning a behavior-agnostic policy from such supervision is therefore ill-posed: deterministic regression averages over plausible modes, while winner-takes-all training requires reliable mode assignment and can suffer from sparse or biased supervision. Precomputed anchors restore explicit multimodality, but fixed path-speed patterns trade scene-specific coverage against online selection cost. To address these challenges, we propose Learning Behavior-Aware Trajectory Priors (BATPriors), an end-to-end planning framework that generates scene-conditioned trajectory priors for distinct driving behaviors. Specifically, each learnable behavior query represents a combination of lateral and longitudinal maneuvers and attends to hidden representations from multiple layers of a vision-language model (VLM). The trajectory decoder transforms the behavior features into trajectory priors corresponding to different driving behaviors. Building on behavior-conditioned trajectory priors, BATPriors generates multiple candidate trajectories for each driving behavior and refines them using local BEV features sampled within vehicle-geometry-aware regions. These features enhance the representation of the vehicle's spatial relationships with the road and surrounding traffic participants at future poses, providing local geometric information to guide trajectory refinement. BATPriors achieves a PDMS of 92.7 on NAVSIM v1 and an EPDMS of 89.3 on NAVSIM v2.",
+    "abstract_zh": "单个驾驶场景可能支持多种可行的操作，但现有的驾驶数据集通常每个场景仅提供一条专家轨迹。因此，从这种监督中学习与行为无关的策略是不适定的：确定性回归会对合理的模态进行平均，而赢家通吃的训练则需要可靠的模态分配，并可能遭受稀疏或有偏监督的影响。预先计算的锚点可以恢复显式的多模态，但固定的路径-速度模式在场景特定覆盖范围与在线选择成本之间进行了权衡。为了应对这些挑战，我们提出了学习行为感知轨迹先验（BATPriors），这是一个端到端的规划框架，为不同的驾驶行为生成场景条件轨迹先验。具体而言，每个可学习的行为查询都代表了横向和纵向操作的组合，并关注来自视觉语言模型（VLM）多层的隐藏表示。轨迹解码器将行为特征转换为对应不同驾驶行为的轨迹先验。基于行为条件的轨迹先验，BATPriors为每种驾驶行为生成多个候选轨迹，并利用在车辆几何感知区域内采样的局部BEV特征对它们进行细化。这些特征增强了车辆在未来位姿下与道路及周围交通参与者空间关系的表示，为轨迹细化提供了局部几何信息。BATPriors在NAVSIM v1上达到了92.7的PDMS，在NAVSIM v2上达到了89.3的EPDMS。",
+    "summary_zh": "针对现有轨迹预测中单一专家监督导致的多模态学习困难问题，本文提出了BATPriors框架。该方法利用视觉语言模型的特征学习行为感知的轨迹先验，并通过结合车辆几何信息的局部BEV特征对多模态候选轨迹进行细化。实验结果表明，该方法在多个基准测试中表现出色，有效提升了自动驾驶轨迹规划的准确性。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "VLM"
+    ],
+    "base_arxiv_id": "2612.13257",
+    "version": 1
+  },
+  {
+    "arxiv_id": "2612.13021v1",
+    "title": "Retrospection, Inspection and Prospection: Holistic Temporal Modeling for Vision-and-Language Navigation",
+    "authors": [
+      "Nan Song",
+      "Bozhou Zhang",
+      "Xiatian Zhu",
+      "Jiankang Deng",
+      "Li Zhang"
+    ],
+    "published": "2026-12-08T11:56:38+00:00",
+    "updated": "2026-12-08T11:56:38+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.13021v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.13021v1",
+    "arxiv_categories": [
+      "cs.RO"
+    ],
+    "abstract_en": "Large vision-language models (VLMs) have shown promising capabilities in scene understanding, enhancing the explainability of driving behaviors and interactivity with users. Existing methods primarily fine-tune general-purpose VLMs on multi-view images and driving-related text, or integrate them with end-to-end (E2E) driving systems. However, these approaches often lack effective cross-view interaction, task-specific adaptation, and structured spatial and motion priors required for complex driving scenarios. To address these limitations, we propose a novel vision-language framework tailored for autonomous driving, called TriPNav. Our framework emulates modern E2E driving paradigms by incorporating holistic scene understanding and a task-specialized structure into VLMs. Specifically, we introduce a Preliminary Interaction (PI) encoder to capture cross-view scene relationships through alternating attention, and Parallel LoRA (P-LoRA) to enable specialized reasoning across perception, prediction, and planning tasks. Furthermore, we integrate intermediate features from a pretrained E2E driving model, enriched with numerical and textual prompts, to enhance spatial awareness and motion understanding. Extensive experiments on DriveLM demonstrate that TriPNav consistently improves three representative VLM backbones, achieving absolute Final Score gains of 1.57, 1.58, and 1.72 points, respectively. On nuScenes-QA, TriPNav achieves 51.8% overall accuracy, outperforming the strongest compared baseline by 1.3 percentage points.",
+    "abstract_zh": "大型视觉语言模型（VLM）在场景理解方面展现出了广阔的应用前景，能够增强驾驶行为的可解释性及与用户的交互性。现有方法主要通过在多视角图像和驾驶相关文本上微调通用 VLM，或将其集成到端到端（E2E）驾驶系统中。然而，这些方法通常缺乏复杂驾驶场景所需的有效跨视角交互、特定任务适配以及结构化的空间和运动先验。为解决这些局限性，我们提出了一种名为 TriPNav 的新型自动驾驶视觉语言框架。我们的框架通过将全局场景理解和任务专用结构融入 VLM，模拟了现代端到端驾驶范式。具体而言，我们引入了初步交互（PI）编码器，通过交替注意力机制捕获跨视角场景关系；并利用并行 LoRA（P-LoRA）实现感知、预测和规划任务的专业化推理。此外，我们集成了预训练端到端驾驶模型的中间特征，并辅以数值和文本提示，以增强空间感知和运动理解能力。在 DriveLM 上的大量实验表明，TriPNav 能持续提升三种代表性 VLM 基干模型的效果，其最终得分分别提高了 1.57、1.58 和 1.72 个绝对百分点。在 nuScenes-QA 数据集上，TriPNav 实现了 51.8% 的整体准确率，比表现最好的对比基准高出 1.3 个百分点。",
+    "summary_zh": "针对现有自动驾驶视觉语言模型在跨视角交互和任务适配方面的不足，本论文提出了 TriPNav 框架。该方法通过引入 PI 编码器进行跨视角交互，并结合 P-LoRA 和预训练的端到端驾驶特征，显著提升了模型在场景理解、预测及规划任务上的性能。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "VLM"
+    ],
+    "base_arxiv_id": "2612.13021",
+    "version": 1
+  },
+  {
     "arxiv_id": "2612.06316v1",
     "title": "LoopDrive: Compact End-to-End Autonomous Driving with Selectively Looped Transformers",
     "authors": [
