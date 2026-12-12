@@ -27,8 +27,8 @@
       "cs.RO"
     ],
     "abstract_en": "Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the VLM either at the input level, as LiDAR or estimated depth, or at the feature level, as the features of a frozen 3D foundation model. However, they share two drawbacks: the VLM receives geometry instead of learning it, and the external geometry source remains in the inference loop. GeoAuto instead supervises geometry at the output level: the VLM predicts a metric point map from its own visual tokens, and an occupancy expert predicts class-agnostic occupancy and its scene flow. The targets are built offline from LiDAR and 3D boxes, and all geometry heads are removed after training, so GeoAuto remains a camera-only VLA with the inputs and latency of its base model. In our ablation studies, output-level supervision improves planning at no inference cost, whereas input- and feature-level injection fail to improve planning despite adding 37-62% latency and nearly doubling memory usage. Moreover, output-level supervision is effective only when the target is class-agnostic and its gradients reach a fully trained vision encoder. GeoAuto achieves the best planning results among compared methods on nuScenes without ego status, the highest driving score on Bench2Drive, and the highest PDMS on NAVSIM.",
-    "abstract_zh": "",
-    "summary_zh": "Gemini 总结暂不可用。英文摘要要点预览：Vision-Language-Action (VLA) models bring the world knowledge of vision-language models (VLMs) to end-to-end autonomous driving, but they are pre-trained on 2D image-text alignment and encode little metric 3D structure. Existing methods provide geometry to the...",
+    "abstract_zh": "视觉-语言-动作（VLA）模型将视觉-语言模型（VLM）的世界知识引入端到端自动驾驶，但它们通常在2D图像-文本对齐上进行预训练，缺乏度量性的3D结构信息。现有方法要么在输入层提供LiDAR或估计深度，要么在特征层引入冻结的3D基础模型特征，但这两种方式都存在缺陷：VLM仅是被动接收几何信息而非自主学习，且推理过程中必须依赖外部几何源。GeoAuto提出在输出层进行几何监督：VLM根据自身的视觉标记预测度量点图，同时通过占用专家预测类别无关的占用率及其场景流。这些目标是在离线阶段利用LiDAR和3D框生成的，且所有几何头在训练后会被移除，因此GeoAuto始终是一个纯视觉VLA，保持了其基础模型的输入方式与延迟表现。消融实验显示，输出层监督在不增加推理成本的情况下改善了规划性能，而输入层和特征层注入不仅增加了37-62%的延迟和近乎翻倍的内存占用，且未能提升规划效果。此外，只有当目标是类别无关且梯度能够作用于完整训练的视觉编码器时，输出层监督才有效。GeoAuto在nuScenes数据集（无自车状态）上取得了对比方法中的最佳规划结果，在Bench2Drive上获得了最高的驾驶分数，并在NAVSIM上达到了最高的PDMS指标。",
+    "summary_zh": "针对VLA模型缺乏3D几何感知的问题，本文提出了GeoAuto方法，通过在输出层引入度量级几何监督，使模型能自主学习几何特征。该方法在训练后移除额外的几何预测头，从而在不增加推理延迟和内存消耗的前提下，显著提升了自动驾驶的规划性能。",
     "domain_keywords": [
       "autonomous driving",
       "end-to-end"
@@ -37,8 +37,7 @@
       "VLM"
     ],
     "base_arxiv_id": "2612.15210",
-    "version": 1,
-    "summary_error": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+    "version": 1
   },
   {
     "arxiv_id": "2612.13257v1",
