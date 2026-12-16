@@ -1,5 +1,43 @@
 [
   {
+    "arxiv_id": "2612.17955v2",
+    "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
+    "authors": [
+      "Deqing Liu",
+      "Yinfeng Gao",
+      "Xueyi Liu",
+      "Yiqing Zhang",
+      "Xun Yang",
+      "Wenxin Wen",
+      "Zichong Gu",
+      "Dong Pan",
+      "Ningyu Che",
+      "Jie Ling",
+      "Qiankun Yu",
+      "Qichao Zhang",
+      "Dongbin Zhao"
+    ],
+    "published": "2026-12-11T04:17:23+00:00",
+    "updated": "2026-12-15T06:01:17+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.17955v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.17955v2",
+    "arxiv_categories": [
+      "cs.RO"
+    ],
+    "abstract_en": "End-to-end driving policies trained on fixed demonstrations suffer from closed-loop distribution shift, where small errors can lead to unseen safety-critical states. Expert takeover data offer targeted corrections for these failures without unsafe trial and error. However, effectively exploiting these data remains challenging: methods based on preference learning lack active exploration, and pipelines that sequentially apply supervised fine-tuning (SFT) and reinforcement learning (RL) are costly and sensitive to SFT initialization. We therefore propose \\textbf{Takeover-Driven Supervised-Reinforcement Fine-Tuning (TD-SRFT)}, an efficient single-stage post-training framework that leverages expert takeover data. A takeover-triggered collector captures diverse policy-conditioned failures, while expert-anchored SFT stabilizes learning and pseudo-simulation-based RL explores alternative actions. TD-SRFT further introduces \\textbf{Competence-Aware Optimization and Data Adaptation (CODA)} to suppress uninformative RL updates and prioritize underperforming semantic scenarios during single-stage post-training. By coupling a sample-level RL gate with scenario-level adaptive sampling, CODA dynamically balances imitation and exploration as policy competence evolves. Repeated collection and post-training form an iterative curriculum over the policy's remaining failures. On Bench2Drive, TD-SRFT consistently improves both the VLA policy SimLingo and the vision-action (VA) policy TFv5, with the post-trained SimLingo achieving state-of-the-art performance among VLA driving methods. Additional evaluation on Longest6 v2 shows clear gains, while ablations and multi-round experiments validate the framework's efficiency and the benefits of iterative learning.",
+    "abstract_zh": "基于固定演示训练的端到端驾驶策略会遭受闭环分布偏移，微小的错误可能导致进入未曾预见的安全性关键状态。专家接管数据为这些失败提供了有针对性的纠正，无需进行不安全的试错。然而，有效利用这些数据仍然具有挑战性：基于偏好学习的方法缺乏主动探索，而顺序应用监督微调（SFT）和强化学习（RL）的流水线不仅成本高昂，且对SFT初始化非常敏感。因此，我们提出了“接管驱动的监督-强化微调（TD-SRFT）”，这是一种利用专家接管数据的高效单阶段后训练框架。接管触发的收集器捕获多种策略条件下的失败，而专家锚定的SFT稳定了学习过程，基于伪模拟的RL则用于探索替代动作。TD-SRFT进一步引入了“能力感知优化与数据自适应（CODA）”，以抑制无信息的RL更新，并在单阶段后训练中优先考虑表现不佳的语义场景。通过将样本级RL门控与场景级自适应采样相结合，CODA随着策略能力的演进动态平衡了模仿与探索。重复的收集与后训练过程构成了针对策略剩余失败的迭代课程。在Bench2Drive基准测试中，TD-SRFT持续提升了VLA策略SimLingo和视觉-动作（VA）策略TFv5的性能，后训练后的SimLingo在VLA驾驶方法中达到了最先进的水平。在Longest6 v2上的额外评估显示了明显的增益，消融实验和多轮实验验证了该框架的效率及迭代学习的优势。",
+    "summary_zh": "针对端到端驾驶策略在闭环环境中因分布偏移导致的安全性问题，该论文提出了TD-SRFT框架，通过专家接管数据进行高效的单阶段监督与强化微调。该方法引入了能力感知优化与数据自适应（CODA）机制，能够动态平衡模仿学习与强化探索。实验结果表明，该框架能显著提升不同驾驶策略的性能，并达到了领域内的领先水平。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "RL"
+    ],
+    "base_arxiv_id": "2612.17955",
+    "version": 2
+  },
+  {
     "arxiv_id": "2612.17955v1",
     "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
     "authors": [
