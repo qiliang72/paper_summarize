@@ -1,5 +1,79 @@
 [
   {
+    "arxiv_id": "2612.30211v1",
+    "base_arxiv_id": "2612.30211",
+    "version": 1,
+    "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+    "authors": [
+      "Tian Zhang",
+      "Jiachun Shi",
+      "Hongrui Ye",
+      "Yusen Wang",
+      "Zengmao Wang",
+      "Qingping Zheng",
+      "Kaixuan Zhou",
+      "Chen Zhao",
+      "Yu Wu",
+      "Yadong Shao",
+      "Honglin Li",
+      "Rui Huang",
+      "Tao Chen"
+    ],
+    "published": "2026-12-18T07:25:35+00:00",
+    "updated": "2026-12-18T07:25:35+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.30211v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.30211v1",
+    "arxiv_categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.LG"
+    ],
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "VLM"
+    ],
+    "abstract_en": "Vision-Language-Action (VLA) models have emerged as a promising paradigm in trajectory planning for end-to-end autonomous driving, with post-training playing a key role in correcting planning failures. However, its effectiveness is constrained by substantial computational overhead and the high cost of collecting additional long-tail failure data. To address these challenges, we propose R$^2$-VLA, the first framework for efficient trajectory optimization through Representation Repair on intermediate VLA features. It leverages failure cases solely from existing training data while keeping the vision-language model (VLM) and action head completely frozen. Specifically, we first develop a Contrastive Repair Consolidation (CRC) module to construct a bank of repair operators that capture shared patterns across scenes. These operators are derived from feature shifts obtained by contrasting the base VLA's failed trajectory predictions with corresponding ground-truth trajectories, using solely the existing training set. We then introduce Repair-Preview Routing (RPR), a lightweight routing network that selects an appropriate repair operator based on scene observations and trajectory previews. The selected operator is applied to the VLM representation, which is subsequently fed into the action head to generate the final trajectory. Extensive experiments on NAVSIM demonstrate that R$^2$-VLA boosts PDMS from 90.48 to 92.76 and ePDMS from 86.30 to 91.04, achieving an average gain of 47.9 points across 1,251 failure scenarios without fine-tuning either the VLM or the action head.",
+    "abstract_zh": "视觉-语言-动作（VLA）模型已成为端到端自动驾驶轨迹规划中一种具有前景的范式，其中后训练在纠正规划失败方面起着关键作用。然而，其有效性受到巨大计算开销和收集额外长尾失败数据的高昂成本的限制。为了应对这些挑战，我们提出了 R$^2$-VLA，这是首个通过对中间 VLA 特征进行表征修复来实现高效轨迹优化的框架。它仅利用现有训练数据中的失败案例，同时保持视觉-语言模型（VLM）和动作头完全冻结。具体而言，我们首先开发了一个对比修复整合（CRC）模块，以构建一个能够捕捉跨场景共享模式的修复算子库。这些算子是通过对比基础 VLA 的失败轨迹预测与相应的真实轨迹，并仅使用现有训练集获得的特征偏移量推导出来的。随后，我们引入了修复预览路由（RPR），这是一种轻量级路由网络，可根据场景观察和轨迹预览选择合适的修复算子。所选算子被应用于 VLM 表征，随后输入动作头以生成最终轨迹。在 NAVSIM 上的广泛实验表明，R$^2$-VLA 将 PDMS 从 90.48 提升至 92.76，将 ePDMS 从 86.30 提升至 91.04，在 1,251 个失败场景中平均提升了 47.9 分，且无需微调 VLM 或动作头。",
+    "summary_zh": "针对自动驾驶 VLA 模型后训练成本高昂的问题，本文提出了 R$^2$-VLA 框架，通过在中间特征层进行表征修复来优化轨迹。该方法利用现有训练数据中的失败案例构建轻量级修复算子库，并通过路由网络动态调整 VLM 输出，在冻结模型参数的情况下有效提升了规划性能。"
+  },
+  {
+    "arxiv_id": "2612.29704v1",
+    "base_arxiv_id": "2612.29704",
+    "version": 1,
+    "title": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
+    "authors": [
+      "Edoardo Palladin",
+      "Parker Ewen",
+      "Dmitriy Rivkin",
+      "Behdad Chalaki",
+      "Mario Bijelic",
+      "Felix Heide"
+    ],
+    "published": "2026-12-17T21:42:44+00:00",
+    "updated": "2026-12-17T21:42:44+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.29704v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.29704v1",
+    "arxiv_categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "world model",
+      "distillation",
+      "RL"
+    ],
+    "abstract_en": "End-to-end (E2E) autonomous driving models map raw sensor observations directly to actions, reducing reliance on hand-designed interfaces between perception, prediction, and planning. Scaling their training in closed-loop (CL) simulation requires synthesizing these observations through video world models or neural rendering and re-encoding sensor information at every step, incurring in substantial computational costs, limiting training scale. We introduce SkipDreaming, a renderless CL simulation approach that skips pixel-level rendering with direct synthesis of the driving model's perceptual latents. We first train a perceptual encoder on open-loop data, then learn a state-conditioned feature model that predicts its latent representations from simulator states $s$. In a high-throughput vectorized physics simulator, we train a privileged state-based teacher policy $π_{\\mathrm{exp}}$ with reinforcement learning (RL) for over 15 billion agent steps. We then distill this teacher into the E2E model's trajectory head $f_T$ with closed-loop DAgger: the student drives in the simulator, the feature model supplies its perceptual features $φ'$, and the teacher provides target trajectories at the states the student visits. No image is rendered or encoded during training. On the NAVSIM v2 benchmark, SkipDreaming improves EPDMS from 48.3 to 52.3 for DrivoR and from 47.4 to 50.8 for DrivoR-BEV. On HUGSIM, it achieves a planned HD-Score of 0.395 and the highest realized HD-Score (0.426).",
+    "abstract_zh": "端到端（E2E）自动驾驶模型将原始传感器观测直接映射为动作，减少了对感知、预测和规划之间手动设计接口的依赖。在闭环（CL）仿真中扩展其训练需要通过视频世界模型或神经渲染来合成这些观测，并每一步重新编码传感器信息，这会带来巨大的计算成本，从而限制了训练规模。我们引入了SkipDreaming，这是一种无需渲染的闭环仿真方法，通过直接合成驾驶模型的感知潜变量来跳过像素级渲染。我们首先在开环数据上训练感知编码器，然后学习一个状态条件特征模型，从模拟器状态中预测其潜变量表示。在一个高吞吐量的向量化物理模拟器中，我们利用强化学习（RL）训练了一个基于特权状态的教师策略，进行了超过150亿步的智能体训练。随后，我们通过闭环DAgger将该教师模型蒸馏到E2E模型的轨迹头中：学生在模拟器中驾驶，特征模型提供其感知特征，教师则在学生访问的状态下提供目标轨迹。在训练过程中无需渲染或编码任何图像。在NAVSIM v2基准测试中，SkipDreaming将DrivoR的EPDMS从48.3提升至52.3，将DrivoR-BEV的EPDMS从47.4提升至50.8。在HUGSIM上，它实现了0.395的计划HD-Score和最高的实现HD-Score（0.426）。",
+    "summary_zh": "针对端到端自动驾驶闭环训练中因渲染导致的高计算成本问题，该论文提出了SkipDreaming方法，通过直接合成感知潜变量替代像素级渲染。该方法结合了基于状态的强化学习教师策略与闭环蒸馏技术，实现了高效的自动驾驶模型训练。实验结果表明，该方法在多个基准测试中显著提升了驾驶性能指标。"
+  },
+  {
     "arxiv_id": "2612.29249v1",
     "base_arxiv_id": "2612.29249",
     "version": 1,
