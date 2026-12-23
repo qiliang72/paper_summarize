@@ -1,5 +1,35 @@
 [
   {
+    "arxiv_id": "2612.36025v1",
+    "base_arxiv_id": "2612.36025",
+    "version": 1,
+    "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
+    "authors": [
+      "Huiwen Yang",
+      "Yu Zhou",
+      "Luciano Baresi",
+      "Taolue Chen"
+    ],
+    "published": "2026-12-21T23:49:33+00:00",
+    "updated": "2026-12-21T23:49:33+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.36025v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.36025v1",
+    "arxiv_categories": [
+      "cs.RO",
+      "cs.SE"
+    ],
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "world model"
+    ],
+    "abstract_en": "Effective simulation-based testing of autonomous driving systems (ADSs) requires realistic and safety-critical scenarios in which surrounding vehicles interact with the ego vehicle to expose unsafe decisions. However, search-based methods rely on costly simulation runs to observe such interactions, whereas learning-based methods are either constrained by predefined behavior templates or primarily guided by adversarial objectives that overlook the resulting interactions. In this paper, we present DiffScenario, an interaction-aware scenario generation framework that combines a conditional diffusion model with a latent world model. The world model predicts how the ego vehicle responds to candidate trajectories of surrounding vehicles and evaluates the scenario risk and interaction intensity, which are used to fine-tune the diffusion model to generate safety-critical scenarios. Furthermore, smoothness guidance during sampling ensures that the generated trajectories can be tracked by simulator controllers. We evaluate DiffScenario against four baselines on two ADSs: one end-to-end and one modular. The results show that, after filtering out false-positive collisions, DiffScenario achieves the highest valid collision rates of 21.00% and 18.50% on the two ADSs, outperforming the strongest baseline by 31.25% and 23.33%, respectively, while maintaining the realism and executability of the generated trajectories.",
+    "abstract_zh": "自动驾驶系统（ADS）的有效模拟测试需要真实且具备安全性挑战的场景，其中周围车辆需与自动驾驶车辆交互以暴露不安全的决策。然而，基于搜索的方法依赖昂贵的模拟运行来观察此类交互，而基于学习的方法要么受限于预定义的行为模板，要么主要由忽视交互结果的对抗性目标所引导。在本文中，我们提出了 DiffScenario，这是一种将条件扩散模型与潜在世界模型相结合的交互感知场景生成框架。世界模型预测自动驾驶车辆如何响应周围车辆的候选轨迹，并评估场景风险和交互强度，这些信息被用于微调扩散模型以生成安全性挑战场景。此外，采样过程中的平滑度引导确保生成的轨迹能被模拟器控制器跟踪。我们在两个自动驾驶系统上对比了 DiffScenario 与四个基线方法。结果表明，在过滤掉误报碰撞后，DiffScenario 在两个自动驾驶系统上分别达到了 21.00% 和 18.50% 的最高有效碰撞率，比最强基线分别高出 31.25% 和 23.33%，同时保持了生成轨迹的真实性和可执行性。",
+    "summary_zh": "针对自动驾驶测试中生成高交互性挑战场景的需求，该论文提出了 DiffScenario 框架，通过结合条件扩散模型与潜在世界模型，实现了对场景风险和交互强度的精细预测与评估。该方法有效提升了碰撞场景生成的质量与有效性，在保证轨迹真实可执行的前提下，显著优于现有的搜索或学习类基线模型。"
+  },
+  {
     "arxiv_id": "2612.30211v1",
     "base_arxiv_id": "2612.30211",
     "version": 1,
