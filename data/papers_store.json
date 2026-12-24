@@ -1,5 +1,74 @@
 [
   {
+    "arxiv_id": "2612.38555v1",
+    "title": "AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving",
+    "authors": [
+      "Zhidong Wang",
+      "Qihang Huang",
+      "Yangang Ren",
+      "Zirui Li",
+      "Zhan Chen",
+      "Han Yu",
+      "Chen Lv"
+    ],
+    "published": "2026-12-23T08:22:04+00:00",
+    "updated": "2026-12-23T08:22:04+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.38555v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38555v1",
+    "arxiv_categories": [
+      "cs.RO",
+      "cs.LG"
+    ],
+    "abstract_en": "End-to-end autonomous driving is dominated by imitation of expert logs, a paradigm that suffers from distribution shift, causal confusion, and imperfect demonstrations. Reinforcement learning (RL) promises closed-loop robustness without inheriting expert biases, but remains constrained by the cost of closed-loop interaction at scale. We instead close the loop on the logs themselves: AutoSandbox compiles annotated driving logs into validated tasks with reactive traffic, verifiable rewards, and resettable states, rendering observations in the feature space to make large-scale closed-loop RL affordable. DMR-PPO (Decisive-Moment Restart PPO) keeps the privileged annotations inside the learner: it restarts training before decisive moments in the logs and channels annotations to the critic, with a formal bound on the bias the restarts introduce. Evaluated on Bench2Drive with logs from two experts of different driving styles and two perception pre-training paradigms, RL from scratch on a pretrained perception-only backbone yields the first end-to-end policy trained without imitation to approach state-of-the-art performance (75.9% success rate and 90.4 driving score within 24 GPU-hours), while RL post-training of TransFuser++ raises its driving score from 84.2 to 89.8. Case studies further show that the RL policies can avoid failures the experts incur in certain scenarios.",
+    "abstract_zh": "端到端自动驾驶主要依赖于对专家日志的模仿，这种范式存在分布偏移、因果混淆和示范不完美等问题。强化学习（RL）有望在不继承专家偏差的情况下实现闭环鲁棒性，但受限于大规模闭环交互的高昂成本。我们转而直接在日志本身上构建闭环：AutoSandbox 将标注的驾驶日志编译为包含反应式交通、可验证奖励和可重置状态的验证任务，通过在特征空间进行观测渲染，使大规模闭环强化学习成为可能。DMR-PPO（关键时刻重置 PPO）将特权标注保留在学习器内部：它在日志中的关键时刻之前重启训练，并将标注引导至评价器，同时对重启引入的偏差给出了形式化的界限。在 Bench2Drive 基准测试中，使用来自两种不同驾驶风格专家和两种感知预训练范式的日志进行评估，在预训练的感知骨干网络上从零开始进行强化学习，首次在不使用模仿学习的情况下，使端到端策略达到接近最先进水平（24个GPU小时内成功率达75.9%，驾驶得分为90.4），而对 TransFuser++ 进行强化学习后训练则将其驾驶得分从84.2提升至89.8。案例研究进一步表明，强化学习策略能够避免专家在某些场景下出现的故障。",
+    "summary_zh": "针对端到端自动驾驶训练中模仿学习的局限性和强化学习交互成本高的问题，本文提出了 AutoSandbox 系统，通过将驾驶日志转化为可闭环训练的虚拟沙箱，显著降低了大规模强化学习的成本。该研究引入了 DMR-PPO 算法，利用特权标注辅助训练，在无需模仿学习的情况下实现了接近当前最优的驾驶表现，并有效提升了现有预训练模型的性能。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "RL"
+    ],
+    "base_arxiv_id": "2612.38555",
+    "version": 1
+  },
+  {
+    "arxiv_id": "2612.38396v1",
+    "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
+    "authors": [
+      "Zhiqi Xia",
+      "Yihuan Wang",
+      "Jinlong Hu",
+      "Yikang Zhou",
+      "Congliang Li",
+      "Junjie Yao",
+      "Chao Lu",
+      "Huanran Wang",
+      "Zhiyong Cui",
+      "Shunping Ji"
+    ],
+    "published": "2026-12-23T06:00:39+00:00",
+    "updated": "2026-12-23T06:00:39+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.38396v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.38396v1",
+    "arxiv_categories": [
+      "cs.CV"
+    ],
+    "abstract_en": "Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving. However, existing approaches mainly optimize a single policy, leaving the effect of different RL treatments on driving capabilities underexplored. Under structured driving rewards, we find that GRPO's variance-dependent scaling changes the relative optimization emphasis across rollout groups. Motivated by this, we introduce reward-variance-aware RL, which explores different treatments of variance-dependent scaling to induce complementary driving specializations. Specifically, Dr.GRPO removes standard-deviation normalization and yields a safety-oriented expert, while our Variance-Gated Scaling GRPO (VGS-GRPO) retains controlled variance-dependent scaling and produces a progress-oriented expert from the same base policy and RL data. Building on this finding, we propose Driving-OPD, a three-stage post training framework consisting of supervised fine-tuning (SFT), reward-variance-aware RL for complementary expert learning, and On-Policy Distillation (OPD) for expert integration. We use Win-Margin-Based Scenario Selection and Dual-Teacher Routing to improve multi-expert distillation by providing more effective expert-specific supervision. Without explicit Chain-of-Thought reasoning or additional planning modules, Driving-OPD directly generates trajectories autoregressively and achieves 92.8 PDMS on NAVSIM v1 and 91.4 EPDMS on NAVSIM v2, highlighting the strong post-training potential of autoregressive Driving VLAs.",
+    "abstract_zh": "强化学习（RL）正日益被用于端到端自动驾驶视觉-语言-动作（VLA）模型的后期训练。然而，现有方法主要优化单一策略，而不同强化学习处理方式对驾驶能力的影响尚未得到充分探索。在结构化驾驶奖励下，我们发现GRPO的方差依赖缩放改变了回放组之间的相对优化重点。受此启发，我们引入了奖励方差感知的强化学习，通过探索不同的方差依赖缩放处理方式来诱导互补的驾驶专业化能力。具体而言，Dr.GRPO移除了标准差归一化，产生了一个注重安全的专家；而我们的方差门控缩放GRPO（VGS-GRPO）则保留了受控的方差依赖缩放，并从相同的基模型和强化学习数据中生成了一个注重进度推进的专家。基于这一发现，我们提出了Driving-OPD，这是一个包含监督微调（SFT）、用于学习互补专家的奖励方差感知强化学习，以及用于专家集成的策略内蒸馏（OPD）的三阶段后期训练框架。我们使用基于胜率边际的场景选择和双教师路由，通过提供更有效的专家特定监督来改进多专家蒸馏。在没有显式思维链推理或额外规划模块的情况下，Driving-OPD直接自回归生成轨迹，并在NAVSIM v1上达到了92.8的PDMS，在NAVSIM v2上达到了91.4的EPDMS，凸显了自回归驾驶VLA模型强大的后期训练潜力。",
+    "summary_zh": "该研究针对端到端自动驾驶模型优化中缺乏多样性策略的问题，提出了一种奖励方差感知的强化学习方法，通过调整方差缩放机制训练出注重安全和进度推进的互补专家。作者通过Driving-OPD框架，利用策略内蒸馏技术将这些专家集成到统一模型中，在NAVSIM基准测试中显著提升了自回归驾驶模型的性能。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "distillation",
+      "RL"
+    ],
+    "base_arxiv_id": "2612.38396",
+    "version": 1
+  },
+  {
     "arxiv_id": "2612.36025v1",
     "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
     "authors": [
