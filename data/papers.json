@@ -1,5 +1,57 @@
 [
   {
+    "arxiv_id": "2612.40796v1",
+    "base_arxiv_id": "2612.40796",
+    "version": 1,
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "authors": [
+      "Zikang Zhou",
+      "Chantong Wang",
+      "Hongxin Chen",
+      "Liang Zhong",
+      "Yangxin Wu",
+      "Yiming Wan",
+      "Bin Zhang",
+      "Ruixiang Sun",
+      "Yi Sun",
+      "Kai Liang",
+      "Ruoyu Chen",
+      "Hua Hu",
+      "Xingtai Gui",
+      "Chuangrong Chen",
+      "Jianming Li",
+      "Hao Sun",
+      "Haokun Wang",
+      "Linjunhao Xiao",
+      "Lu Zhang",
+      "Wei Zhang",
+      "Zhaoyuan Zou",
+      "Zichao Guo",
+      "Peiliang Li",
+      "Xiaozhi Chen"
+    ],
+    "published": "2026-12-24T11:18:07+00:00",
+    "updated": "2026-12-24T11:18:07+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.40796v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.40796v1",
+    "arxiv_categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "world model",
+      "distillation"
+    ],
+    "abstract_en": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.",
+    "abstract_zh": "尽管多模态大语言模型（MLLMs）在数字世界中实现了规模化，但通向物理智能的路径在视觉-语言-动作模型、世界-动作模型和动作条件世界模型之间仍然呈现碎片化。在这种碎片化背后存在一个基础性问题：什么样的学习目标和架构能使物理人工智能（Physical AI）具有可扩展性？正如以语言为中心的下一个词预测构成了 MLLMs 的基础，本研究探讨了物理智能的相同逻辑，即以动作为中心的学习。通过对物理交互序列进行自监督的下一个潜在状态预测，同时仅解码动作而不生成像素，一种自包含的目标函数统一了潜在空间中的表征学习、世界建模和策略预训练——我们将这种范式称为表征-动作-世界（RAW）学习。实现这一原则需要超越数字人工智能抽象的物理原生架构。我们引入了世界 Transformer（WoT），这是一个具有跨任意传感器原生 4D 建模、面向可扩展编码的无 ViT 多模态潜在融合，以及针对异构实体的任意维度、可变长度动作块生成功能的时空动作骨干网络。它们共同催生了 ORIGIN-0，这是首个在完全端到端机制下从头开始预训练的物理原生基础模型，无需知识蒸馏且采用单阶段训练，并由一个统一了 28,000 小时驾驶、操作、导航和自我中心数据的通用数据引擎驱动。在 10 亿参数的紧凑规模下，ORIGIN-0 在自动驾驶和具身智能应用中实现了无缝迁移。据我们所知，这是首个在非玩具级、多领域物理人工智能基准测试中达到前沿性能的端到端联合嵌入预测架构（JEPA），为各种任务和实体建立了共享的基础。",
+    "summary_zh": "该研究针对物理人工智能领域缺乏统一可扩展架构的问题，提出了以动作为中心的 RAW 学习范式和物理原生架构 World Transformer。通过在统一的 28,000 小时多模态数据集上进行端到端的联合嵌入预测预训练，模型 ORIGIN-0 在自动驾驶和具身智能等多种任务中展现了卓越的迁移性能。"
+  },
+  {
     "arxiv_id": "2612.38555v1",
     "base_arxiv_id": "2612.38555",
     "version": 1,
@@ -33,9 +85,9 @@
     "summary_zh": "针对端到端自动驾驶训练中模仿学习的局限性和强化学习交互成本高的问题，本文提出了 AutoSandbox 系统，通过将驾驶日志转化为可闭环训练的虚拟沙箱，显著降低了大规模强化学习的成本。该研究引入了 DMR-PPO 算法，利用特权标注辅助训练，在无需模仿学习的情况下实现了接近当前最优的驾驶表现，并有效提升了现有预训练模型的性能。"
   },
   {
-    "arxiv_id": "2612.38396v1",
+    "arxiv_id": "2612.38396v2",
     "base_arxiv_id": "2612.38396",
-    "version": 1,
+    "version": 2,
     "title": "Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation",
     "authors": [
       "Zhiqi Xia",
@@ -50,9 +102,9 @@
       "Shunping Ji"
     ],
     "published": "2026-12-23T06:00:39+00:00",
-    "updated": "2026-12-23T06:00:39+00:00",
-    "arxiv_url": "http://arxiv.org/abs/2612.38396v1",
-    "pdf_url": "https://arxiv.org/pdf/2612.38396v1",
+    "updated": "2026-12-24T08:07:32+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.38396v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.38396v2",
     "arxiv_categories": [
       "cs.CV"
     ],
@@ -65,8 +117,8 @@
       "RL"
     ],
     "abstract_en": "Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving. However, existing approaches mainly optimize a single policy, leaving the effect of different RL treatments on driving capabilities underexplored. Under structured driving rewards, we find that GRPO's variance-dependent scaling changes the relative optimization emphasis across rollout groups. Motivated by this, we introduce reward-variance-aware RL, which explores different treatments of variance-dependent scaling to induce complementary driving specializations. Specifically, Dr.GRPO removes standard-deviation normalization and yields a safety-oriented expert, while our Variance-Gated Scaling GRPO (VGS-GRPO) retains controlled variance-dependent scaling and produces a progress-oriented expert from the same base policy and RL data. Building on this finding, we propose Driving-OPD, a three-stage post training framework consisting of supervised fine-tuning (SFT), reward-variance-aware RL for complementary expert learning, and On-Policy Distillation (OPD) for expert integration. We use Win-Margin-Based Scenario Selection and Dual-Teacher Routing to improve multi-expert distillation by providing more effective expert-specific supervision. Without explicit Chain-of-Thought reasoning or additional planning modules, Driving-OPD directly generates trajectories autoregressively and achieves 92.8 PDMS on NAVSIM v1 and 91.4 EPDMS on NAVSIM v2, highlighting the strong post-training potential of autoregressive Driving VLAs.",
-    "abstract_zh": "强化学习（RL）正日益被用于端到端自动驾驶视觉-语言-动作（VLA）模型的后期训练。然而，现有方法主要优化单一策略，而不同强化学习处理方式对驾驶能力的影响尚未得到充分探索。在结构化驾驶奖励下，我们发现GRPO的方差依赖缩放改变了回放组之间的相对优化重点。受此启发，我们引入了奖励方差感知的强化学习，通过探索不同的方差依赖缩放处理方式来诱导互补的驾驶专业化能力。具体而言，Dr.GRPO移除了标准差归一化，产生了一个注重安全的专家；而我们的方差门控缩放GRPO（VGS-GRPO）则保留了受控的方差依赖缩放，并从相同的基模型和强化学习数据中生成了一个注重进度推进的专家。基于这一发现，我们提出了Driving-OPD，这是一个包含监督微调（SFT）、用于学习互补专家的奖励方差感知强化学习，以及用于专家集成的策略内蒸馏（OPD）的三阶段后期训练框架。我们使用基于胜率边际的场景选择和双教师路由，通过提供更有效的专家特定监督来改进多专家蒸馏。在没有显式思维链推理或额外规划模块的情况下，Driving-OPD直接自回归生成轨迹，并在NAVSIM v1上达到了92.8的PDMS，在NAVSIM v2上达到了91.4的EPDMS，凸显了自回归驾驶VLA模型强大的后期训练潜力。",
-    "summary_zh": "该研究针对端到端自动驾驶模型优化中缺乏多样性策略的问题，提出了一种奖励方差感知的强化学习方法，通过调整方差缩放机制训练出注重安全和进度推进的互补专家。作者通过Driving-OPD框架，利用策略内蒸馏技术将这些专家集成到统一模型中，在NAVSIM基准测试中显著提升了自回归驾驶模型的性能。"
+    "abstract_zh": "强化学习（RL）正日益被用于端到端自动驾驶视觉-语言-动作（VLA）模型的后训练中。然而，现有方法主要优化单一策略，而不同强化学习处理方式对驾驶能力的影响尚缺乏深入探讨。在结构化驾驶奖励下，我们发现 GRPO 的方差依赖缩放改变了回放组间的相对优化重点。受此启发，我们引入了奖励方差感知的强化学习，通过探索对方差依赖缩放的不同处理方式来诱导互补的驾驶专业化能力。具体而言，Dr.GRPO 移除了标准差归一化并产生了一个以安全为导向的专家，而我们的方差门控缩放 GRPO（VGS-GRPO）保留了受控的方差依赖缩放，并从相同的基础策略和 RL 数据中产生了一个以进度为导向的专家。基于这一发现，我们提出了 Driving-OPD，这是一个包含监督微调（SFT）、用于互补专家学习的奖励方差感知强化学习，以及用于专家整合的策略内蒸馏（OPD）的三阶段后训练框架。我们利用基于胜率边际的场景选择和双教师路由，通过提供更有效的专家特定监督来改进多专家蒸馏。在没有显式思维链推理或额外规划模块的情况下，Driving-OPD 直接以自回归方式生成轨迹，并在 NAVSIM v1 上实现了 92.8 的 PDMS，在 NAVSIM v2 上实现了 91.4 的 EPDMS，突显了自回归驾驶 VLA 的强大后训练潜力。",
+    "summary_zh": "针对端到端自动驾驶模型中单一策略优化不足的问题，本文提出了 Driving-OPD 框架，通过引入奖励方差感知强化学习来训练互补的专家策略。该方法利用方差处理差异诱导出安全与进度导向的专家，并通过策略内蒸馏和双教师路由技术将专家能力整合，显著提升了自回归驾驶 VLA 模型的规划性能。"
   },
   {
     "arxiv_id": "2612.36025v1",
