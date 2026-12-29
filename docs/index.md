@@ -1,6 +1,6 @@
 # arXiv 自动驾驶论文
 
-Generated: 2026-12-27 23:24 UTC
+Generated: 2026-12-29 02:42 UTC
 
 当前展示 219 篇论文的最新版本。旧版本只保留 arXiv 链接。
 
@@ -23,11 +23,11 @@ Generated: 2026-12-27 23:24 UTC
   </thead>
   <tbody>
     <tr>
-      <td style="width: 23%; vertical-align: top;"><strong>1. ORIGIN-0: Embracing Action-Centric Physical AI Pretraining</strong><br><span>Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, Yiming Wan, Bin Zhang, Ruixiang Sun, Yi Sun, Kai Liang, Ruoyu Chen, Hua Hu, Xingtai Gui, Chuangrong Chen, Jianming Li, Hao Sun, Haokun Wang, Linjunhao Xiao, Lu Zhang, Wei Zhang, Zhaoyuan Zou, Zichao Guo, Peiliang Li, Xiaozhi Chen</span></td>
-      <td style="width: 13%; vertical-align: top;"><div>2026-12-24</div><div>2026-12-24</div><div><a href="http://arxiv.org/abs/2612.40796v1">2612.40796v1</a> / <a href="https://arxiv.org/pdf/2612.40796v1">PDF</a></div><div>cs.AI, cs.CV, cs.RO</div></td>
+      <td style="width: 23%; vertical-align: top;"><strong>1. ORIGIN-0: Embracing Action-Centric Physical AI Pretraining</strong><br><span>Zikang Zhou, Chantong Wang, Hongxin Chen, Liang Zhong, Yangxin Wu, Ruixiang Sun, Yiming Wan, Bin Zhang, Yi Sun, Kai Liang, Ruoyu Chen, Hua Hu, Xingtai Gui, Chuangrong Chen, Jianming Li, Hao Sun, Haokun Wang, Linjunhao Xiao, Lu Zhang, Wei Zhang, Zhaoyuan Zou, Zichao Guo, Peiliang Li, Xiaozhi Chen</span></td>
+      <td style="width: 13%; vertical-align: top;"><div>2026-12-24</div><div>2026-12-25</div><div><a href="http://arxiv.org/abs/2612.40796v2">2612.40796v2</a> / <a href="https://arxiv.org/pdf/2612.40796v2">PDF</a></div><div class="old-versions">旧版：<a href="http://arxiv.org/abs/2612.40796v1">v1</a></div><div>cs.AI, cs.CV, cs.RO</div></td>
       <td style="width: 10%; vertical-align: top;">world model, distillation</td>
-      <td style="width: 34%; vertical-align: top;"><strong>中文摘要</strong><br>尽管多模态大语言模型（MLLMs）在数字世界中实现了规模化，但通向物理智能的路径在视觉-语言-动作模型、世界-动作模型和动作条件世界模型之间仍然呈现碎片化。在这种碎片化背后存在一个基础性问题：什么样的学习目标和架构能使物理人工智能（Physical AI）具有可扩展性？正如以语言为中心的下一个词预测构成了 MLLMs 的基础，本研究探讨了物理智能的相同逻辑，即以动作为中心的学习。通过对物理交互序列进行自监督的下一个潜在状态预测，同时仅解码动作而不生成像素，一种自包含的目标函数统一了潜在空间中的表征学习、世界建模和策略预训练——我们将这种范式称为表征-动作-世界（RAW）学习。实现这一原则需要超越数字人工智能抽象的物理原生架构。我们引入了世界 Transformer（WoT），这是一个具有跨任意传感器原生 4D 建模、面向可扩展编码的无 ViT 多模态潜在融合，以及针对异构实体的任意维度、可变长度动作块生成功能的时空动作骨干网络。它们共同催生了 ORIGIN-0，这是首个在完全端到端机制下从头开始预训练的物理原生基础模型，无需知识蒸馏且采用单阶段训练，并由一个统一了 28,000 小时驾驶、操作、导航和自我中心数据的通用数据引擎驱动。在 10 亿参数的紧凑规模下，ORIGIN-0 在自动驾驶和具身智能应用中实现了无缝迁移。据我们所知，这是首个在非玩具级、多领域物理人工智能基准测试中达到前沿性能的端到端联合嵌入预测架构（JEPA），为各种任务和实体建立了共享的基础。</td>
-      <td style="width: 20%; vertical-align: top;">该研究针对物理人工智能领域缺乏统一可扩展架构的问题，提出了以动作为中心的 RAW 学习范式和物理原生架构 World Transformer。通过在统一的 28,000 小时多模态数据集上进行端到端的联合嵌入预测预训练，模型 ORIGIN-0 在自动驾驶和具身智能等多种任务中展现了卓越的迁移性能。</td>
+      <td style="width: 34%; vertical-align: top;"><strong>中文摘要</strong><br>尽管多模态大语言模型（MLLMs）已在数字世界中实现了规模化，但通往物理智能的路径在视觉-语言-动作模型、世界-动作模型和动作条件世界模型之间仍然呈现碎片化。在这种碎片化之下隐藏着一个根本性问题：什么样的学习目标和架构能使物理人工智能（Physical AI）实现规模化？正如以语言为中心的“下一个标记预测”支撑着多模态大语言模型，本研究探讨了物理智能的同等逻辑，即“以动作为中心”的学习。通过在物理交互序列上进行自监督的“下一个潜变量预测”，同时仅解码动作而不生成像素，一种自包含的目标函数在潜空间内统一了表征学习、世界建模和策略预训练——我们将这一范式称为表征-动作-世界（RAW）学习。实现这一原则需要超越数字人工智能抽象的物理原生架构。我们引入了世界 Transformer（WoT），这是一个时空动作骨干网络，具备跨任意传感器的原生 4D 建模、面向可扩展编码的去 ViT 化多模态潜变量融合，以及针对异构实体生成任意维度和可变长度动作块的能力。在此基础上，我们推出了 ORIGIN-0，这是首个在完全端到端机制下从零开始预训练的物理原生基础模型，无需知识蒸馏且为单阶段训练，并由一个整合了 28,000 小时驾驶、操作、导航和自我中心数据的通用数据引擎驱动。ORIGIN-0 在 10 亿参数的紧凑规模下，可在自动驾驶和具身智能应用之间无缝迁移。据我们所知，这是首个在非玩具、多领域物理人工智能基准测试中达到前沿性能的端到端联合嵌入预测架构（JEPA），为不同的任务和实体建立了共享的基础。</td>
+      <td style="width: 20%; vertical-align: top;">针对物理人工智能领域缺乏统一可扩展学习范式的问题，本文提出了以动作为中心的 RAW 学习范式，并设计了物理原生架构 World Transformer。通过在 2.8 万小时多模态数据上进行端到端的联合嵌入预测训练，ORIGIN-0 模型在自动驾驶和具身智能任务中展现了高效的迁移能力与前沿性能。</td>
     </tr>
     <tr>
       <td style="width: 23%; vertical-align: top;"><strong>2. AutoSandbox: Driving Logs as Sandboxes for Efficient Reinforcement Learning of End-to-End Driving</strong><br><span>Zhidong Wang, Qihang Huang, Yangang Ren, Zirui Li, Zhan Chen, Han Yu, Chen Lv</span></td>

@@ -1,5 +1,57 @@
 [
   {
+    "arxiv_id": "2612.40796v2",
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "authors": [
+      "Zikang Zhou",
+      "Chantong Wang",
+      "Hongxin Chen",
+      "Liang Zhong",
+      "Yangxin Wu",
+      "Ruixiang Sun",
+      "Yiming Wan",
+      "Bin Zhang",
+      "Yi Sun",
+      "Kai Liang",
+      "Ruoyu Chen",
+      "Hua Hu",
+      "Xingtai Gui",
+      "Chuangrong Chen",
+      "Jianming Li",
+      "Hao Sun",
+      "Haokun Wang",
+      "Linjunhao Xiao",
+      "Lu Zhang",
+      "Wei Zhang",
+      "Zhaoyuan Zou",
+      "Zichao Guo",
+      "Peiliang Li",
+      "Xiaozhi Chen"
+    ],
+    "published": "2026-12-24T11:18:07+00:00",
+    "updated": "2026-12-25T07:23:28+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.40796v2",
+    "pdf_url": "https://arxiv.org/pdf/2612.40796v2",
+    "arxiv_categories": [
+      "cs.AI",
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract_en": "While multimodal large language models (MLLMs) have unlocked scaling in the digital world, the path toward physical intelligence remains fragmented across vision-language-action models, world-action models, and action-conditioned world models. Beneath this fragmentation lies a foundational question: what learning objective and architecture make Physical AI scalable? Just as language-centric next-token prediction underpins MLLMs, this research explores the same rationale for physical intelligence, i.e., action-centric learning. Through self-supervised next-latent prediction over physical interaction sequences while decoding actions alone without pixel generation, a self-contained objective unifies representation learning, world modeling, and policy pretraining in latent space---a paradigm we term Representation-Action-World (RAW) learning. Realizing this principle demands a physics-native architecture beyond the abstractions of Digital AI. We introduce World Transformer (WoT), a space-time-action backbone featuring native 4D modeling across arbitrary sensors, ViT-free multimodal latent fusion towards scalable encoding, and arbitrary-dimensional, variable-length action chunk generation for heterogeneous embodiments. Together, they give rise to ORIGIN-0, the first physics-native foundation model pretrained in a truly end-to-end regime---entirely from scratch, without knowledge distillation, and in a single stage---powered by a universal data engine unifying 28,000 hours of driving, manipulation, navigation, and egocentric data. At a compact 1B-parameter scale, ORIGIN-0 transfers seamlessly across autonomous driving and embodied applications. To our knowledge, it is the first end-to-end Joint-Embedding Predictive Architecture (JEPA) to achieve frontier performance on non-toy, multi-domain Physical AI benchmarks, establishing a shared foundation across diverse tasks and embodiments.",
+    "abstract_zh": "尽管多模态大语言模型（MLLMs）已在数字世界中实现了规模化，但通往物理智能的路径在视觉-语言-动作模型、世界-动作模型和动作条件世界模型之间仍然呈现碎片化。在这种碎片化之下隐藏着一个根本性问题：什么样的学习目标和架构能使物理人工智能（Physical AI）实现规模化？正如以语言为中心的“下一个标记预测”支撑着多模态大语言模型，本研究探讨了物理智能的同等逻辑，即“以动作为中心”的学习。通过在物理交互序列上进行自监督的“下一个潜变量预测”，同时仅解码动作而不生成像素，一种自包含的目标函数在潜空间内统一了表征学习、世界建模和策略预训练——我们将这一范式称为表征-动作-世界（RAW）学习。实现这一原则需要超越数字人工智能抽象的物理原生架构。我们引入了世界 Transformer（WoT），这是一个时空动作骨干网络，具备跨任意传感器的原生 4D 建模、面向可扩展编码的去 ViT 化多模态潜变量融合，以及针对异构实体生成任意维度和可变长度动作块的能力。在此基础上，我们推出了 ORIGIN-0，这是首个在完全端到端机制下从零开始预训练的物理原生基础模型，无需知识蒸馏且为单阶段训练，并由一个整合了 28,000 小时驾驶、操作、导航和自我中心数据的通用数据引擎驱动。ORIGIN-0 在 10 亿参数的紧凑规模下，可在自动驾驶和具身智能应用之间无缝迁移。据我们所知，这是首个在非玩具、多领域物理人工智能基准测试中达到前沿性能的端到端联合嵌入预测架构（JEPA），为不同的任务和实体建立了共享的基础。",
+    "summary_zh": "针对物理人工智能领域缺乏统一可扩展学习范式的问题，本文提出了以动作为中心的 RAW 学习范式，并设计了物理原生架构 World Transformer。通过在 2.8 万小时多模态数据上进行端到端的联合嵌入预测训练，ORIGIN-0 模型在自动驾驶和具身智能任务中展现了高效的迁移能力与前沿性能。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "world model",
+      "distillation"
+    ],
+    "base_arxiv_id": "2612.40796",
+    "version": 2
+  },
+  {
     "arxiv_id": "2612.40796v1",
     "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
     "authors": [
