@@ -1,5 +1,68 @@
 [
   {
+    "arxiv_id": "2612.42813v1",
+    "base_arxiv_id": "2612.42813",
+    "version": 1,
+    "title": "Scenario-Driven Post-Training of End-to-End Autonomous Driving Models via Dual-Source Trajectory Distillation",
+    "authors": [
+      "Wei Liu",
+      "Fengxiang Guo",
+      "Yonggang Liu",
+      "Fuxing Wei",
+      "Zheng Chen",
+      "Bowen Chen"
+    ],
+    "published": "2026-12-26T13:55:08+00:00",
+    "updated": "2026-12-26T13:55:08+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.42813v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.42813v1",
+    "arxiv_categories": [
+      "cs.RO",
+      "cs.CV"
+    ],
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "distillation"
+    ],
+    "abstract_en": "Adapting to complex traffic interactions remains challenging for vision-based end-to-end autonomous driving models. Although corrective post-training can improve planning in targeted scenarios, it may compromise previously learned behaviors. Moreover, simply increasing the volume of training data does not necessarily improve adaptation, while repeatedly computing unchanged planning representations incurs unnecessary computational overhead. To address these challenges, this paper proposes a scenario-driven post-training framework that integrates interactive scenario construction, dual-source trajectory distillation, and planning input reuse. The ADISS-20 suite comprises 20 routes systematically designed to capture diverse traffic interactions, varying levels of complexity, and different road geometries. Corrections from a privileged teacher are integrated with predictions from the initial model to balance behavioral adaptation and preservation, while frozen planning representations are cached and reused across optimization iterations to reduce redundant computation. The proposed framework is instantiated on UniAD and evaluated on Bench2Drive v0.0.4 with the teacher disabled. Using 11,055 corrective samples collected from only 15 active routes, the ADISS-20 correction-only model achieves a mean Driving Score of 44.19 across all 220 routes, exceeding the published UniAD reference of 38.69 by 5.50 points. Among five locally evaluated models on 44 development routes, it achieves the highest Driving Score of 47.19, outperforming the 46.31 baseline and historical 64-route adaptations scoring 40.15 and 37.22. These results, reinforced by progress-penalty decomposition and matched-budget retention analyses, suggest that carefully designed interactive scenarios can enable effective closed-loop adaptation with substantially reduced requirements for corrective data collection.",
+    "abstract_zh": "适应复杂的交通交互对于基于视觉的端到端自动驾驶模型来说仍然具有挑战性。虽然修正性后训练可以改善特定场景下的规划表现，但它可能会损害模型先前学到的行为。此外，仅仅增加训练数据量并不一定能改善适应性，而重复计算未改变的规划表示会带来不必要的计算开销。为了应对这些挑战，本文提出了一种场景驱动的后训练框架，集成了交互式场景构建、双源轨迹蒸馏和规划输入重用。ADISS-20套件包含20条系统设计的路线，旨在捕捉多样化的交通交互、不同复杂程度和道路几何形状。来自特权教师的修正与初始模型的预测相结合，以平衡行为适应与保持，同时将冻结的规划表示在优化迭代中进行缓存和重用，以减少冗余计算。所提框架在UniAD上进行了实例化，并在禁用教师的情况下在Bench2Drive v0.0.4上进行了评估。利用仅从15条主动路线收集的11,055个修正样本，ADISS-20修正模型在所有220条路线上实现了44.19的平均驾驶评分，超过了已发表的UniAD参考值38.69分，提升了5.50分。在44条开发路线上的五个本地评估模型中，它达到了47.19的最高驾驶评分，优于46.31的基准以及历史64条路线适应的40.15和37.22分。这些结果通过进度惩罚分解和匹配预算保留分析得到了进一步验证，表明精心设计的交互式场景可以在大幅减少修正数据收集需求的情况下，实现有效的闭环适应。",
+    "summary_zh": "针对端到端自动驾驶模型在复杂交通环境下适应性不足及训练效率低的问题，本文提出了一种场景驱动的后训练框架。该方法通过ADISS-20交互场景集、双源轨迹蒸馏策略及规划输入缓存重用机制，在平衡模型行为保持与适应的同时减少了计算开销。实验结果表明，该框架在显著减少数据需求的前提下，有效提升了自动驾驶模型的规划性能。"
+  },
+  {
+    "arxiv_id": "2612.43213v1",
+    "base_arxiv_id": "2612.43213",
+    "version": 1,
+    "title": "ReSightDrive:Learning from Privileged Futures and Sample Disagreement in World-Action Models",
+    "authors": [
+      "Yuhao Su",
+      "Boyang Jia",
+      "Wanjun Du",
+      "Jiawei Pan",
+      "Yang Li",
+      "Shunli Zhang"
+    ],
+    "published": "2026-12-24T13:15:02+00:00",
+    "updated": "2026-12-24T13:15:02+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.43213v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.43213v1",
+    "arxiv_categories": [
+      "cs.CV"
+    ],
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "distillation"
+    ],
+    "abstract_en": "Video-generation-based world-action models (WAMs) extend pretrained video generators to autonomous driving by jointly predicting future scenes and ego trajectories. However, inaccurate imagined futures can mislead trajectory generation, while repeated rajectory samples for the same scene vary substantially in driving quality. We propose ReSightDrive, an end-to-end driving system integrating an efficient world-action model with two new post-training methods: imagination-swap distillation (ISD) and learning from disagreement (LfD). ISD is designed to transfer planning guidance from a teacher conditioned on recorded future observations to the student. Rather than imitating human or teacher trajectories, ISD distills the teacher's planning behavior within the student's own generation process, improving planning with the student's imagined futures. To generate high-quality trajectories more consistently, we present LfD, which learns from within-scene disagreement. It uses reward contrasts to guide policy updates while preserving their relative strength across scenes. ReSightDrive achieves state-of-the-art performance among comparable WAMs on NAVSIM dataset. It scores 92.7 PDMS on navtest and 43.5 EPDMS on navhard, and incorporating SimScale data raises these scores to 93.3 and 51.9. Our model also achieves strong performance on PhysicalAI-AV and WOD-E2E, demonstrating its generality across driving datasets.",
+    "abstract_zh": "基于视频生成的动作世界模型（WAMs）通过联合预测未来场景和自身轨迹，将预训练的视频生成器扩展到了自动驾驶领域。然而，不准确的想象未来可能会误导轨迹生成，且同一场景下重复的轨迹采样在驾驶质量上存在巨大差异。我们提出了 ReSightDrive，这是一个集成了高效动作世界模型与两种新型后训练方法的端到端驾驶系统：想象交换蒸馏（ISD）和基于分歧的学习（LfD）。ISD 旨在将以记录的未来观测为条件的教师模型的规划引导迁移至学生模型。ISD 不仅仅是模仿人类或教师的轨迹，而是在学生自身的生成过程中蒸馏教师的规划行为，从而改善学生基于其想象未来的规划能力。为了更一致地生成高质量轨迹，我们提出了 LfD，通过场景内分歧进行学习。它利用奖励对比来指导策略更新，同时保持策略在不同场景间的相对强度。ReSightDrive 在 NAVSIM 数据集上的同类 WAM 中实现了最先进的性能。它在 navtest 上获得了 92.7 的 PDMS 分数，在 navhard 上获得了 43.5 的 EPDMS 分数，引入 SimScale 数据后这些分数分别提升至 93.3 和 51.9。我们的模型在 PhysicalAI-AV 和 WOD-E2E 上也表现出色，证明了其在不同驾驶数据集上的通用性。",
+    "summary_zh": "针对动作世界模型在轨迹生成中面临的未来预测不准确及采样质量不一致问题，本文提出了 ReSightDrive 系统。该系统通过引入想象交换蒸馏与基于分歧的学习方法，利用教师引导与场景内奖励对比优化规划策略。实验结果表明，该模型在多个自动驾驶基准测试中均达到了领先的性能水平。"
+  },
+  {
     "arxiv_id": "2612.40796v2",
     "base_arxiv_id": "2612.40796",
     "version": 2,
@@ -83,6 +146,37 @@
     "abstract_en": "End-to-end autonomous driving is dominated by imitation of expert logs, a paradigm that suffers from distribution shift, causal confusion, and imperfect demonstrations. Reinforcement learning (RL) promises closed-loop robustness without inheriting expert biases, but remains constrained by the cost of closed-loop interaction at scale. We instead close the loop on the logs themselves: AutoSandbox compiles annotated driving logs into validated tasks with reactive traffic, verifiable rewards, and resettable states, rendering observations in the feature space to make large-scale closed-loop RL affordable. DMR-PPO (Decisive-Moment Restart PPO) keeps the privileged annotations inside the learner: it restarts training before decisive moments in the logs and channels annotations to the critic, with a formal bound on the bias the restarts introduce. Evaluated on Bench2Drive with logs from two experts of different driving styles and two perception pre-training paradigms, RL from scratch on a pretrained perception-only backbone yields the first end-to-end policy trained without imitation to approach state-of-the-art performance (75.9% success rate and 90.4 driving score within 24 GPU-hours), while RL post-training of TransFuser++ raises its driving score from 84.2 to 89.8. Case studies further show that the RL policies can avoid failures the experts incur in certain scenarios.",
     "abstract_zh": "端到端自动驾驶主要依赖于对专家日志的模仿，这种范式存在分布偏移、因果混淆和示范不完美等问题。强化学习（RL）有望在不继承专家偏差的情况下实现闭环鲁棒性，但受限于大规模闭环交互的高昂成本。我们转而直接在日志本身上构建闭环：AutoSandbox 将标注的驾驶日志编译为包含反应式交通、可验证奖励和可重置状态的验证任务，通过在特征空间进行观测渲染，使大规模闭环强化学习成为可能。DMR-PPO（关键时刻重置 PPO）将特权标注保留在学习器内部：它在日志中的关键时刻之前重启训练，并将标注引导至评价器，同时对重启引入的偏差给出了形式化的界限。在 Bench2Drive 基准测试中，使用来自两种不同驾驶风格专家和两种感知预训练范式的日志进行评估，在预训练的感知骨干网络上从零开始进行强化学习，首次在不使用模仿学习的情况下，使端到端策略达到接近最先进水平（24个GPU小时内成功率达75.9%，驾驶得分为90.4），而对 TransFuser++ 进行强化学习后训练则将其驾驶得分从84.2提升至89.8。案例研究进一步表明，强化学习策略能够避免专家在某些场景下出现的故障。",
     "summary_zh": "针对端到端自动驾驶训练中模仿学习的局限性和强化学习交互成本高的问题，本文提出了 AutoSandbox 系统，通过将驾驶日志转化为可闭环训练的虚拟沙箱，显著降低了大规模强化学习的成本。该研究引入了 DMR-PPO 算法，利用特权标注辅助训练，在无需模仿学习的情况下实现了接近当前最优的驾驶表现，并有效提升了现有预训练模型的性能。"
+  },
+  {
+    "arxiv_id": "2612.43201v1",
+    "base_arxiv_id": "2612.43201",
+    "version": 1,
+    "title": "MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving",
+    "authors": [
+      "Runxi Zhang",
+      "Hengke Chen",
+      "Wenlong Liao",
+      "Hui Xue",
+      "Wenhao Li",
+      "Bo Jin"
+    ],
+    "published": "2026-12-23T06:10:06+00:00",
+    "updated": "2026-12-23T06:10:06+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.43201v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.43201v1",
+    "arxiv_categories": [
+      "cs.CV"
+    ],
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "RL"
+    ],
+    "abstract_en": "The computational and memory demands of billion-parameter vision-language-action (VLA) foundation models create a growing efficiency gap for real-time autonomous driving. We investigate how architectural specialization and shared computation can improve planning performance without scaling model size. We propose MoEAD, an efficient heterogeneous mixture-of-experts framework for end-to-end diffusion driving. With only 12.56M trainable parameters atop a frozen ResNet-34 backbone, MoEAD combines a shared diffusion base with four behavior-specific experts through per-trajectory Top-2 routing, generating diverse trajectory candidates in a single two-step denoising pass. To address gradient imbalance and directional conflicts during multi-branch training, we introduce AnchorGrad, an asymmetric gradient coordinator that imposes relative norm bounds and a primary-centered trust region. We establish a theoretical lower bound on primary-gradient alignment before optimizer preconditioning, with no additional inference cost. On 12,146 NAVSIM navtest scenes, MoEAD achieves a mean Predictive Driver Model Score of 89.98 across three inference-noise seeds, reaching a peak of 90.04 without online reinforcement learning. On an NVIDIA RTX PRO 6000 at batch size one, MoEAD achieves 39.2 FPS in eager FP32 with 322 MB of peak GPU memory and 110.4 FPS with FP32 CUDA Graph replay. Expanding the candidate pool from 20 to 100 adds only 1.0 ms for MoEAD versus 23.0 ms for repeated DiffusionDrive sampling with the same ranker in eager FP32. Compared with WAM-Diff at its default reduced precision on the same GPU, MoEAD in eager FP32 achieves a 167-fold inference speedup and uses 82 times less peak GPU memory. These results demonstrate the potential of architectural specialization and computation sharing for efficient autonomous driving. Code and model weights will be available at https://github.com/COOWAI/MoEAD.",
+    "abstract_zh": "十亿参数规模的视觉-语言-动作（VLA）基础模型在计算和内存需求方面给实时自动驾驶带来了日益增长的效率鸿沟。我们研究了如何在不增加模型规模的情况下，通过架构专门化和计算共享来提升规划性能。我们提出了 MoEAD，这是一个用于端到端扩散驾驶的高效异构专家混合框架。MoEAD 在冻结的 ResNet-34 主干之上仅需 1256 万个可训练参数，通过基于轨迹的 Top-2 路由将共享扩散基座与四个行为特定的专家相结合，在单次两步去噪过程中生成多样化的轨迹候选。为了解决多分支训练过程中的梯度不平衡和方向冲突，我们引入了 AnchorGrad，这是一种非对称梯度协调器，它施加了相对范数边界和以主任务为中心的信任域。我们在优化器预处理之前建立了主梯度对齐的理论下界，且不产生额外的推理成本。在 12,146 个 NAVSIM 导航测试场景中，MoEAD 在三个推理噪声种子下的平均预测驾驶员模型得分为 89.98，在无需在线强化学习的情况下峰值达到 90.04。在 NVIDIA RTX PRO 6000 上，以批次大小为 1 时，MoEAD 在 FP32 下达到 39.2 FPS，峰值 GPU 内存占用为 322 MB；使用 FP32 CUDA Graph 重放时达到 110.4 FPS。将候选池从 20 个扩大到 100 个，MoEAD 仅需增加 1.0 毫秒，而使用相同排序器的重复 DiffusionDrive 采样在 FP32 下需增加 23.0 毫秒。与同等 GPU 上默认缩减精度的 WAM-Diff 相比，MoEAD 在 FP32 下实现了 167 倍的推理速度提升，且峰值 GPU 内存使用量减少了 82 倍。这些结果证明了架构专门化和计算共享在高效自动驾驶方面的潜力。",
+    "summary_zh": "本文针对自动驾驶中大型基础模型带来的计算与内存效率挑战，提出了 MoEAD 框架。该方法通过异构专家混合架构与 AnchorGrad 梯度协调机制，在保持轻量化参数的同时实现了高效的轨迹生成。实验结果表明，MoEAD 在显著提升推理速度与降低内存开销的同时，保持了卓越的规划性能。"
   },
   {
     "arxiv_id": "2612.38396v2",
