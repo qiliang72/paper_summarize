@@ -1,5 +1,41 @@
 [
   {
+    "arxiv_id": "2612.46121v1",
+    "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+    "authors": [
+      "Xiaoyu Li",
+      "Jiajia Fu",
+      "Xian Wu",
+      "Jianyun Xu",
+      "Chunyong Hu",
+      "Ruihang Li",
+      "Zhiqiang Jiang",
+      "Sheng Yang",
+      "Lijun Zhao",
+      "Lining Sun"
+    ],
+    "published": "2026-12-29T07:35:49+00:00",
+    "updated": "2026-12-29T07:35:49+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.46121v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.46121v1",
+    "arxiv_categories": [
+      "cs.CV",
+      "cs.RO"
+    ],
+    "abstract_en": "Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context through bird's-eye-view (BEV) features or task-specific instance queries. In this paper, we present SimpleAD, a scene-centric and perception-free E2EAD framework that integrates latent scene prediction into a temporal driving policy. SimpleAD encodes the environment into sparse scene tokens with global context, from which a lightweight planning decoder directly predicts future waypoints. This compact design dispenses with explicit perception supervision, reducing annotation costs and inference latency while mitigating cascaded perception errors. For temporal modeling, SimpleAD formulates scene propagation as a predict-update estimation process. An action-conditioned transformer-based scene predictor serves as a latent world model, producing task-relevant priors that directly inform planning at subsequent time steps. A cross-attention temporal encoder then updates these priors with current observations, yielding posterior scene representations for planning and further propagation. Trained solely with camera inputs and expert trajectory supervision, SimpleAD achieves 86.7 PDMS at 86.2 FPS on the large-scale NAVSIM benchmark with a ResNet-34 backbone, demonstrating a favorable balance between planning accuracy and computational efficiency. With a stronger self-supervised backbone, SimpleAD achieves state-of-the-art performance among perception-free methods, outperforming many perception-supervised approaches. On the photorealistic closed-loop benchmark, SimpleAD also matches or surpasses current leading baselines.",
+    "abstract_zh": "时间建模对于端到端自动驾驶（E2EAD）至关重要，它能够复用历史上下文以实现一致的规划。现有方法通常通过鸟瞰图（BEV）特征或特定于任务的实例查询来整合时间上下文。在本文中，我们提出了 SimpleAD，这是一个以场景为中心且无需感知的 E2EAD 框架，它将潜在场景预测集成到时间驱动策略中。SimpleAD 将环境编码为具有全局上下文的稀疏场景标记，从中轻量级规划解码器可以直接预测未来航点。这种紧凑的设计免去了显式的感知监督，在降低标注成本和推理延迟的同时，减轻了级联感知误差。对于时间建模，SimpleAD 将场景传播表述为一种“预测-更新”估计过程。一个基于动作条件 Transformer 的场景预测器充当潜在世界模型，产生直接为后续时间步规划提供信息的任务相关先验。随后，交叉注意力时间编码器利用当前观测值更新这些先验，产生用于规划和进一步传播的后验场景表示。SimpleAD 仅使用摄像头输入和专家轨迹监督进行训练，在基于 ResNet-34 主干的大规模 NAVSIM 基准测试中，以 86.2 FPS 的速度达到了 86.7 的 PDMS 分数，展现了规划精度与计算效率之间的良好平衡。在使用更强的主干网络时，SimpleAD 在无需感知的方法中达到了最先进的性能，优于许多需要感知监督的方法。在照片级逼真的闭环基准测试中，SimpleAD 也匹配或超越了当前领先的基准模型。",
+    "summary_zh": "本文针对端到端自动驾驶中的时间建模问题，提出了 SimpleAD 这一以场景为中心且无需显式感知监督的框架。该方法通过将场景传播建模为预测-更新过程，利用动作条件 Transformer 实现时序推理，在实现高效规划的同时保持了极高的计算速度。实验结果表明，该模型在多个基准测试中展现了优异的规划精度与性能。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "world model"
+    ],
+    "base_arxiv_id": "2612.46121",
+    "version": 1
+  },
+  {
     "arxiv_id": "2612.42813v1",
     "title": "Scenario-Driven Post-Training of End-to-End Autonomous Driving Models via Dual-Source Trajectory Distillation",
     "authors": [
