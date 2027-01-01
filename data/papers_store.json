@@ -1,5 +1,75 @@
 [
   {
+    "arxiv_id": "2612.48132v1",
+    "title": "ESD: Beyond Data and Model Scaling for Embodied Self-Driving",
+    "authors": [
+      "Zixiang Ren",
+      "Dongxin Fu",
+      "Zhengzhi Yu",
+      "Xiaolei Chen",
+      "Haifeng Shi",
+      "Xucheng Guo",
+      "Jinhao Chai",
+      "Runxi Zhang",
+      "Yongbin Huang",
+      "Wenlong Liao",
+      "Hui Xue"
+    ],
+    "published": "2026-12-30T09:58:13+00:00",
+    "updated": "2026-12-30T09:58:13+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.48132v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48132v1",
+    "arxiv_categories": [
+      "cs.RO"
+    ],
+    "abstract_en": "Scaling end-to-end (E2E) autonomous driving typically relies on expanding dataset volume or online model capacity. Under standard trajectory imitation, however, each logged scene is supervised primarily by a single executed ego trajectory, leaving spatial context, short-horizon traffic dynamics, and multi-objective behavioral constraints under-exploited. We formulate supervision efficiency--maximizing decision-relevant learning signals extracted per recorded frame under a fixed dataset, perception interface, and onboard budget--and instantiate it in ESD (Embodied Self-Driving), a compact BEV-to-trajectory planner built around a 64-token scene bottleneck. ESD couples three offline-concentrated mechanisms: (i) an asymmetric Global + Navigation Query bottleneck (32G+32N) separating route-agnostic global context from route-anchored corridor retrieval; (ii) a lightweight, training-only residual world model that trains global queries to predict short-horizon dynamic-foreground evolution atop detached current geometry at zero runtime cost; and (iii) DriveOptimizer, a post-training gradient coordinator that decomposes auxiliary kinematic, safety, and comfort objectives around the primary imitation anchor to prevent trajectory drift. Trained on 7.31M planning frames and evaluated on a clip-disjoint 7,510-frame benchmark, ESD reduces five-second displacement errors ($\\mathrm{ADE}_5$/$\\mathrm{FDE}_5$) by 21.85%/23.47% and raises the collision-free rate (NC) by 5.62 percentage points (to 96.74%) over a homogeneous 64-token baseline, within 10.21M active parameters and 18.23 ms FP32 latency on a single A100 GPU. Structured spatial, temporal, and gradient-level supervision thus markedly improves E2E planning accuracy and safety under a fixed corpus and nearly unchanged online footprint.",
+    "abstract_zh": "端到端（E2E）自动驾驶的规模化通常依赖于扩大数据集规模或增加在线模型容量。然而，在标准的轨迹模仿学习下，每个记录的场景主要由单一执行的自车轨迹进行监督，导致空间背景、短时交通动态以及多目标行为约束未得到充分利用。我们提出了监督效率的概念，即在固定的数据集、感知接口和车载预算下，最大化每帧记录中提取的决策相关学习信号。并将其实例化为 ESD（具身自动驾驶），这是一个基于 64-token 场景瓶颈的紧凑型 BEV 转轨迹规划器。ESD 结合了三种离线集约机制：(i) 非对称的全局 + 导航查询瓶颈（32G+32N），将与路线无关的全局背景与路线锚定的走廊检索分离开来；(ii) 一个轻量级的、仅在训练阶段使用的残差世界模型，它在训练全局查询时，在分离的当前几何结构之上预测短时动态前景演变，且运行零成本；(iii) DriveOptimizer，一种训练后的梯度协调器，它围绕主要的模仿锚点分解辅助运动学、安全性和舒适性目标，以防止轨迹漂移。在 731 万帧规划数据上进行训练，并在 7510 帧的片段不相交基准测试中进行评估，ESD 将 5 秒位移误差（ADE5/FDE5）分别降低了 21.85%/23.47%，并将无碰撞率（NC）提高了 5.62 个百分点（达到 96.74%），且在单张 A100 GPU 上仅包含 1021 万个有效参数，FP32 延迟为 18.23 毫秒。因此，结构化的空间、时间以及梯度层面的监督，显著提高了在固定语料库和几乎不变的在线占用规模下 E2E 规划的准确性和安全性。",
+    "summary_zh": "针对端到端自动驾驶中监督信号利用不足的问题，本文提出了 ESD 框架，通过引入非对称查询瓶颈、训练时残差世界模型以及梯度协调器来优化监督效率。该方法在不增加模型在线计算开销的前提下，显著提升了轨迹规划的精度和安全性，并在大规模数据集上验证了其优越性。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "world model"
+    ],
+    "base_arxiv_id": "2612.48132",
+    "version": 1
+  },
+  {
+    "arxiv_id": "2612.48061v1",
+    "title": "LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent World Models",
+    "authors": [
+      "Chengen Xie",
+      "Haochen Tian",
+      "Yihong Xu",
+      "Alexandre Boulch",
+      "Zhenjie Yang",
+      "Hongyang Li",
+      "Andrei Bursuc"
+    ],
+    "published": "2026-12-30T09:15:58+00:00",
+    "updated": "2026-12-30T09:15:58+00:00",
+    "arxiv_url": "http://arxiv.org/abs/2612.48061v1",
+    "pdf_url": "https://arxiv.org/pdf/2612.48061v1",
+    "arxiv_categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "abstract_en": "Latent world models offer an efficient way to anticipate the consequences of driving actions. However, existing methods on real-world driving data use these predictions for planning, without closed-loop interaction for policy learning. To close this gap, we introduce LaGym, the first latent world model framework that supports end-to-end policy learning and closed-loop interaction in real-world driving scenes. Starting from sensor observations and ego state, an end-to-end policy repeatedly plans from imagined states. To train the framework, we construct LaGym-Data through targeted trajectory sampling in reconstructed real driving scenes, providing action-conditioned sensor sequences and offline reward supervision. Latent rollouts avoid image synthesis, enabling efficient model-based RL and test-time optimization (TTO). Both use learned dynamics and rewards without further simulator interaction or externally computed rewards. LaGym achieves state-of-the-art closed-loop performance with an HD-Score of 42.1 on HUGSIM and a scene score of 91.04 on AlpaSim nuPlan. It also delivers leading safety-critical performance with a driving score of 68.98 on NavSafe-$\\infty$ and competitive open-loop performance with a PDMS of 90.9 on NAVSIM v1. Code is available at https://github.com/ChengenXie/LaGym.",
+    "abstract_zh": "潜在世界模型提供了一种预测驾驶行为后果的高效方法。然而，现有的真实世界驾驶数据方法仅将这些预测用于规划，而缺乏用于策略学习的闭环交互。为了弥补这一差距，我们引入了 LaGym，这是首个支持在真实驾驶场景中进行端到端策略学习和闭环交互的潜在世界模型框架。从传感器观测和自身状态出发，端到端策略通过想象的状态反复进行规划。为了训练该框架，我们通过在重建的真实驾驶场景中进行有针对性的轨迹采样构建了 LaGym-Data，提供了动作条件下的传感器序列和离线奖励监督。潜在展开（Latent rollouts）避免了图像合成，从而实现了高效的基于模型的强化学习和测试时优化（TTO）。这两者均利用学习到的动力学和奖励，无需进一步的模拟器交互或外部计算奖励。LaGym 实现了领先的闭环性能，在 HUGSIM 上 HD-Score 达到 42.1，在 AlpaSim nuPlan 上场景得分达到 91.04。它还在 NavSafe-∞ 上取得了 68.98 的驾驶得分，展现了领先的安全关键性能，并在 NAVSIM v1 上取得了 90.9 的 PDMS，表现出具有竞争力的开环性能。代码已在 https://github.com/ChengenXie/LaGym 开源。",
+    "summary_zh": "针对现有自动驾驶方法缺乏潜在世界模型下闭环策略学习的问题，论文提出了 LaGym 框架，通过在重建的真实场景中进行潜在空间下的预测与交互实现端到端策略优化。该方法通过引入动作条件下的离线轨迹数据，无需实时模拟器即可进行高效的基于模型的强化学习，并在多个自动驾驶基准测试中达到了领先水平。",
+    "domain_keywords": [
+      "autonomous driving",
+      "end-to-end"
+    ],
+    "topic_keywords": [
+      "world model",
+      "RL"
+    ],
+    "base_arxiv_id": "2612.48061",
+    "version": 1
+  },
+  {
     "arxiv_id": "2612.46121v1",
     "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
     "authors": [
